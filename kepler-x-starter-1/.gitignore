@@ -1,0 +1,12 @@
+# Local Git worktrees
+/dosen/
+/mahasiswa/
+
+# Python and pytest output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+/dist/
+
+*.docx
