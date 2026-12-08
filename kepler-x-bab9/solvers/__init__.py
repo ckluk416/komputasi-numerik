@@ -1,0 +1,1 @@
+"""Kontrak solver mahasiswa."""
